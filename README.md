@@ -5,7 +5,7 @@
 
 **Kirill** · Go backend
 
-I’m a systems administrator learning Go and SQL.  
+I’m learning Go and SQL.  
 I’m looking for a team where I can pick up small backend tasks.
 
 <samp><a href="https://github.com/KirCurs/DonRating">RatingDon</a> · <a href="https://github.com/KirCurs/CourseAdvisor">CourseAdvisor</a></samp>  
