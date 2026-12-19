@@ -1,13 +1,14 @@
-<img src="./assets/profile-header.svg" alt="Kirill — Go backend" width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/torus-dark.gif">
+  <img align="left" width="160" height="160" hspace="12" alt="" src="./assets/torus-light.gif">
+</picture>
 
-I work in Windows and Linux administration and I'm moving into backend development with Go. I'm currently learning SQL and looking for a team where I can take on small backend tasks.
+**Kirill** · Go backend
 
-### Projects
+I’m a systems administrator learning Go and SQL.  
+I’m looking for a team where I can pick up small backend tasks.
 
-**[RatingDon](https://github.com/KirCurs/DonRating)** · Go, PostgreSQL  
-Two services for tablets. One plays a slideshow, the other lets reception staff request a guest rating.
+<samp><a href="https://github.com/KirCurs/DonRating">RatingDon</a> · <a href="https://github.com/KirCurs/CourseAdvisor">CourseAdvisor</a></samp>  
+<samp><a href="https://t.me/user190074">Telegram</a> · <a href="mailto:kirya.gib@gmail.com">Email</a></samp>
 
-**[CourseAdvisor](https://github.com/KirCurs/CourseAdvisor)** · Python, Django, PostgreSQL  
-A university project that ranks free courses based on a student's interests, skills and study goals.
-
-[Telegram](https://t.me/user190074) · [Email](mailto:kirya.gib@gmail.com)
+<br clear="left">
